@@ -11,6 +11,11 @@ category: shape
 subcategory: layout
 universal: false
 relevance: "file:///tests/Aspire.Hosting.Azure*.Tests/*.cs;file:///src/Aspire.Hosting.Azure*/*{Resource,Extensions}.cs;!file:///src/Aspire.Hosting.Azure.Provisioning*/**"
+verification: "file:///tests/Aspire.Hosting.Azure.Tests/Aspire.Hosting.Azure.Tests.csproj;file:///tests/Aspire.Hosting.Redis.Tests/Aspire.Hosting.Redis.Tests.csproj"
+ttl: 180
+verified:
+  date: "2026-12-28"
+  commit: "2e306ac8ac75"
 ---
 
 ## Capsule: AzureTestsLiveTogether

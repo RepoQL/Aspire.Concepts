@@ -15,6 +15,11 @@ category: shape
 subcategory: layout
 universal: false
 relevance: "file:///src/Aspire.{Cli,Dashboard,Hosting,TerminalHost}/*.csproj;file:///src/Aspire.{Cli,Hosting}/Backchannel/**;file:///src/Aspire.Hosting/Dashboard/proto/**;file:///src/Aspire.Dashboard/ServiceClient/**"
+verification: "file:///src/Aspire.Dashboard/Aspire.Dashboard.csproj;file:///src/Aspire.Cli/Aspire.Cli.csproj;file:///src/Aspire.Hosting/Dashboard/proto/dashboard_service.proto;file:///src/Aspire.Hosting/Backchannel/BackchannelDataTypes.cs"
+ttl: 180
+verified:
+  date: "2026-12-28"
+  commit: "2e306ac8ac75"
 ---
 
 ## Capsule: ProgramsShareAContract
